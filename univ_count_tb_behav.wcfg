@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="univ_count_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="univ_count_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="2121998850fs"></ZoomStartTime>
+      <ZoomEndTime time="2122000231fs"></ZoomEndTime>
+      <Cursor1Time time="2122000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="111"></NameColumnWidth>
+      <ValueColumnWidth column_width="86"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="11" />
+   <wvobject fp_name="/univ_count_tb/clk_tb" type="logic">
+      <obj_property name="ElementShortName">clk_tb</obj_property>
+      <obj_property name="ObjectShortName">clk_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/reset_tb" type="logic">
+      <obj_property name="ElementShortName">reset_tb</obj_property>
+      <obj_property name="ObjectShortName">reset_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/set_en_tb" type="logic">
+      <obj_property name="ElementShortName">set_en_tb</obj_property>
+      <obj_property name="ObjectShortName">set_en_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/set_state_tb" type="array">
+      <obj_property name="ElementShortName">set_state_tb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">set_state_tb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/target_tb" type="array">
+      <obj_property name="ElementShortName">target_tb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">target_tb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/sel_tb" type="array">
+      <obj_property name="ElementShortName">sel_tb[2:0]</obj_property>
+      <obj_property name="ObjectShortName">sel_tb[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/hold_tb" type="logic">
+      <obj_property name="ElementShortName">hold_tb</obj_property>
+      <obj_property name="ObjectShortName">hold_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/Q_tb" type="array">
+      <obj_property name="ElementShortName">Q_tb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Q_tb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/alarm_tb" type="logic">
+      <obj_property name="ElementShortName">alarm_tb</obj_property>
+      <obj_property name="ObjectShortName">alarm_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/valid_tb" type="logic">
+      <obj_property name="ElementShortName">valid_tb</obj_property>
+      <obj_property name="ObjectShortName">valid_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/univ_count_tb/file" type="array">
+      <obj_property name="ElementShortName">file[31:0]</obj_property>
+      <obj_property name="ObjectShortName">file[31:0]</obj_property>
+   </wvobject>
+</wave_config>

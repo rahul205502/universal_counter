@@ -1,0 +1,271 @@
+*** UP counter ***
+--- normal count check ---
+sel = 000, target = 1101
+reset = 1, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+--- set and hold check ---
+set_state = 0100, target = 1101
+reset = 0, set = 1, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 1, Q = 1010, alarm = 0
+reset = 0, set = 0, hold = 1, Q = 1010, alarm = 0
+
+*** DOWN counter ***
+--- normal count check ---
+sel = 001, target = 1101
+reset = 1, set = 0, hold = 0, Q = 1111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1111, alarm = 0
+--- set and hold check ---
+set_state = 0001, target = 1101
+reset = 0, set = 1, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1100, alarm = 0
+reset = 0, set = 0, hold = 1, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 1, Q = 1011, alarm = 0
+*** ODD (UP) counter ***
+--- normal count check ---
+sel = 010, target = 1101
+reset = 1, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+--- set and hold check ---
+--- valid set check ---
+set_state = 0011, valid = 1, target = 1101
+reset = 0, set = 1, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 1, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1101, alarm = 1
+--- invalid set check ---
+set_state = 0110, valid = 0, target = 1101
+reset = 0, set = 1, hold = 0, Q = 1111, alarm = 0
+reset = 0, set = 1, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 1, Q = 1011, alarm = 0
+*** ODD (DOWN) counter ***
+--- normal count check ---
+sel = 011, target = 1101
+reset = 1, set = 0, hold = 0, Q = 1111, alarm = 0
+reset = 1, set = 0, hold = 0, Q = 1111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1111, alarm = 0
+--- set and hold check ---
+--- valid set check ---
+set_state = 1011, valid = 1, target = 1101
+reset = 0, set = 1, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+--- invalid set check ---
+set_state = 1010, valid = 0, target = 1101
+reset = 0, set = 1, hold = 0, Q = 1111, alarm = 0
+reset = 0, set = 1, hold = 0, Q = 1101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 1, Q = 0011, alarm = 0
+*** EVEN (UP) counter ***
+--- normal count check ---
+sel = 100, target = 1100
+reset = 1, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 1, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1100, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+--- set and hold check ---
+--- valid set check ---
+set_state = 1010, valid = 1, target = 1100
+reset = 0, set = 1, hold = 0, Q = 1010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1100, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+--- invalid set check ---
+set_state = 0101, valid = 0, target = 1100
+reset = 0, set = 1, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 1, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1100, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 1, Q = 0010, alarm = 0
+*** EVEN (DOWN) counter ***
+--- normal count check ---
+sel = 101, target = 1100
+reset = 1, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 1, set = 0, hold = 0, Q = 1110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1100, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1110, alarm = 0
+--- set and hold check ---
+--- valid set check ---
+set_state = 0010, valid = 1, target = 1100
+reset = 0, set = 1, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 1, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1100, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 1010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+--- invalid set check ---
+set_state = 1011, valid = 0, target = 1100
+reset = 0, set = 1, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1100, alarm = 1
+reset = 0, set = 0, hold = 1, Q = 1100, alarm = 1
+reset = 0, set = 0, hold = 1, Q = 1100, alarm = 1
+*** MOD 10 counter ***
+--- normal count check ---
+sel = 110, target = 0101
+reset = 1, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+--- set and hold check ---
+--- valid set check ---
+set_state = 1000, valid = 1, target = 0101
+reset = 0, set = 1, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 1, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+--- invalid set check ---
+set_state = 1110, valid = 0, target = 0101
+reset = 0, set = 1, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 1, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 1, Q = 0000, alarm = 0
+*** MOD 12 counter ***
+--- normal count check ---
+sel = 111, target = 0101
+reset = 1, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+--- set and hold check ---
+--- valid set check ---
+set_state = 0101, valid = 1, target = 0101
+reset = 0, set = 1, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 1, hold = 0, Q = 0101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1010, alarm = 0
+--- invalid set check ---
+set_state = 1110, valid = 0, target = 0101
+reset = 0, set = 1, hold = 0, Q = 1011, alarm = 0
+reset = 0, set = 1, hold = 0, Q = 0000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0010, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0011, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0100, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0101, alarm = 1
+reset = 0, set = 0, hold = 1, Q = 0101, alarm = 1
+reset = 0, set = 0, hold = 0, Q = 0110, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 0111, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1000, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1001, alarm = 0
+reset = 0, set = 0, hold = 0, Q = 1010, alarm = 0
